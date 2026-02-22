@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+    
+    /* Warm wood-inspired palette with amber and cream accents */
+    --background: 0.97 0.015 50;
+    --foreground: 0.25 0.02 40;
+    
+    --card: 0.98 0.01 45;
+    --card-foreground: 0.25 0.02 40;
+    
+    --popover: 0.98 0.01 45;
+    --popover-foreground: 0.25 0.02 40;
+    
+    /* Rich walnut brown - primary brand color */
+    --primary: 0.35 0.08 40;
+    --primary-foreground: 0.97 0.015 50;
+    
+    /* Warm amber accent */
+    --secondary: 0.75 0.12 60;
+    --secondary-foreground: 0.25 0.02 40;
+    
+    /* Subtle beige muted tones */
+    --muted: 0.92 0.02 50;
+    --muted-foreground: 0.50 0.03 40;
+    
+    /* Deep forest green accent for luxury feel */
+    --accent: 0.45 0.08 160;
+    --accent-foreground: 0.97 0.015 50;
+    
+    --destructive: 0.55 0.20 25;
+    --destructive-foreground: 0.98 0.01 45;
+    
+    --border: 0.88 0.02 45;
+    --input: 0.88 0.02 45;
+    --ring: 0.35 0.08 40;
+    
+    --chart-1: 0.35 0.08 40;
+    --chart-2: 0.75 0.12 60;
+    --chart-3: 0.45 0.08 160;
+    --chart-4: 0.60 0.10 50;
+    --chart-5: 0.50 0.06 35;
+  }
+
+  .dark {
+    /* Dark mode with rich, warm tones */
+    --background: 0.18 0.02 35;
+    --foreground: 0.95 0.01 50;
+    
+    --card: 0.22 0.03 38;
+    --card-foreground: 0.95 0.01 50;
+    
+    --popover: 0.22 0.03 38;
+    --popover-foreground: 0.95 0.01 50;
+    
+    --primary: 0.75 0.12 60;
+    --primary-foreground: 0.18 0.02 35;
+    
+    --secondary: 0.35 0.08 40;
+    --secondary-foreground: 0.95 0.01 50;
+    
+    --muted: 0.28 0.03 38;
+    --muted-foreground: 0.70 0.02 45;
+    
+    --accent: 0.55 0.10 160;
+    --accent-foreground: 0.95 0.01 50;
+    
+    --destructive: 0.60 0.22 25;
+    --destructive-foreground: 0.95 0.01 50;
+    
+    --border: 0.32 0.03 38;
+    --input: 0.32 0.03 38;
+    --ring: 0.75 0.12 60;
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Outfit', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  
+  .font-body {
+    font-family: 'Outfit', sans-serif;
+  }
+  
+  .font-mono {
+    font-family: 'Space Mono', monospace;
+  }
+  
+  .text-gradient-wood {
+    background: linear-gradient(135deg, oklch(0.35 0.08 40), oklch(0.55 0.10 45), oklch(0.75 0.12 60));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .bg-grain {
+    background-image: 
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+  }
+}
